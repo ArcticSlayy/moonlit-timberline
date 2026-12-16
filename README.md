@@ -16,7 +16,7 @@ Made by **[@ArcticSlayy](https://github.com/ArcticSlayy)**
 
 ---
 
-**Moonlit Timberline** (theme id `timberline-glow`) is a dark theme for the T3 Code desktop app. A moonlit pine valley sits behind the chat: cabins with warm lit windows, chimney smoke, slow mist, falling snow, twinkling stars, a cloud drifting across the moon, and now and then a shooting star.
+**Moonlit Timberline** (theme id `timberline-glow`) is a dark theme for the T3 Code desktop app. A moonlit pine valley sits behind the chat: cabins with warm lit windows, chimney smoke, slow mist, falling snow with the odd wind gust, twinkling stars, a cloud drifting across the moon, now and then a shooting star, and someone walking the lantern trail down to the cabin. When T3 is waiting for your answer, the cabin's porch light comes on.
 
 It's designed for long sessions and for astigmatism:
 
