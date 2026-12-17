@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/preview.jpg" alt="Moonlit Timberline theme in T3 Code: a snowy night forest with a moon, lit cabins and falling snow behind the chat" width="100%">
+<img src="docs/demo.gif" alt="Moonlit Timberline theme in T3 Code, animated: snow falling in two depths past a moonlit forest with lit cabins and floodlit night ski runs behind the chat" width="100%">
 
 ### A snowy night-forest lodge for T3 Code. Soft and easy on the eyes, but still high contrast.
 
@@ -25,7 +25,7 @@ It's designed for long sessions and for astigmatism:
 - Clear, distinct colours for working, waiting, input and done.
 - Every animation is opacity or transform only, so when idle the window makes **0 repaints**.
 
-The preview above comes from a test page. Its project and thread names are made up.
+The animation above comes from a test page. Its project and thread names are made up.
 
 ## Install
 
