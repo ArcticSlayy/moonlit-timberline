@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/demo.gif" alt="Moonlit Timberline theme in T3 Code, animated: snow falling in two depths past a moonlit forest with lit cabins and floodlit night ski runs behind the chat" width="100%">
+<img src="docs/demo.gif" alt="Moonlit Timberline theme in T3 Code, animated: snow falling in two depths past a blue moonlit forest with lit cabins behind the chat" width="100%">
 
 ### A snowy night-forest lodge for T3 Code. Soft and easy on the eyes, but still high contrast.
 
