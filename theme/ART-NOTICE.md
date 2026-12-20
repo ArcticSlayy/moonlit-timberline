@@ -1,7 +1,6 @@
 # Art notice
 
-`theme/timberline-glow.jpg` is an AI-assisted edit of a forest photo. The small moon and cabin images embedded in the CSS come from it too, and so does `docs/preview.jpg`.
+`theme/timberline-glow.webp` was generated with an AI image model for this theme. It is not based on anyone's photograph. The small animated pieces embedded in the CSS (fire, smoke, window, deer, train, reflection) and the images in `docs/` are cut from the same generated scene.
 
-- None of these images are covered by the MIT license that applies to the CSS, JSON and scripts in this repository.
-- They will be removed promptly on request from a rights holder: open an issue on this repository, or contact [@ArcticSlayy](https://github.com/ArcticSlayy) on GitHub.
-- If you reuse the theme, swap in your own image.
+- You may reuse the art with the theme under the same MIT terms as the rest of this repository, as far as rights in generated images exist.
+- If you believe any of it copies your work, open an issue on this repository or contact [@ArcticSlayy](https://github.com/ArcticSlayy) on GitHub, and it will be removed promptly.

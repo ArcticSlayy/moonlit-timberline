@@ -2,4 +2,5 @@
 *.sh text eol=lf
 *.jpg binary
 *.png binary
+*.webp binary
 theme/*.json -text

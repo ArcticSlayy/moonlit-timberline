@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/demo.gif" alt="Moonlit Timberline theme in T3 Code, animated: snow falling in two depths past a blue moonlit forest with lit cabins behind the chat" width="100%">
+<img src="docs/demo.webp" alt="Moonlit Timberline theme in T3 Code, animated: a night train crosses a stone viaduct while a campfire flickers beside a snowed-in cabin, two deer graze, and snow falls behind the chat" width="100%">
 
-### A snowy night-forest lodge for T3 Code. Soft and easy on the eyes, but still high contrast.
+### A snowy night valley for T3 Code, with a cabin, a campfire and the last train. Soft on the eyes, still high contrast.
 
 ![T3 Code theme](https://img.shields.io/badge/T3_Code-theme-8fa6c4?style=flat-square)
 ![dark](https://img.shields.io/badge/appearance-dark-101317?style=flat-square&labelColor=2a2e35)
@@ -16,14 +16,24 @@ Made by **[@ArcticSlayy](https://github.com/ArcticSlayy)**
 
 ---
 
-**Moonlit Timberline** (theme id `timberline-glow`) is a dark theme for the T3 Code desktop app. A moonlit pine valley sits behind the chat: cabins with warm lit windows, chimney smoke, slow mist, falling snow with the odd wind gust, twinkling stars, a cloud drifting across the moon, and now and then a shooting star.
+**Moonlit Timberline** (theme id `timberline-glow`) is a dark theme for the T3 Code desktop app. Behind the chat is a moonlit valley at night, and it is alive:
+
+- A weathered cabin with lit windows, chimney smoke and a campfire that flickers on the snow.
+- Two deer by the fire that browse, lift their heads and flick their ears.
+- A train that crosses the stone viaduct every 36 seconds, with its lights reflected in the pool below.
+- Snow falling in two depths, kept out of the reading column.
 
 It's designed for long sessions and for astigmatism:
 
 - No pure white text, and no glow or blur on text.
-- Large type, with body text at 7.6:1 contrast or better across tested window sizes.
+- Large type. A soft dark band sits behind the reading column, so body text measures 11:1 or better over the photo and muted text 7.9:1, at every window width tested.
 - Clear, distinct colours for working, waiting, input and done.
-- Every animation is opacity or transform only, so when idle the window makes **0 repaints**.
+
+It's also built to cost almost nothing while it runs:
+
+- The background is a still photo (about 150 KB). The moving parts are tiny separate pieces, so the app never redraws the whole picture.
+- Motion uses opacity and transform only. On the test page the window makes **0 repaints** while idle and uses about the same processor time as a plain still background.
+- Your OS **reduce motion** setting stops the fire, smoke, deer, train and falling snow.
 
 The animation above comes from a test page. Its project and thread names are made up.
 
@@ -43,11 +53,11 @@ macOS / Linux
 curl -fsSL https://raw.githubusercontent.com/ArcticSlayy/moonlit-timberline/main/install.sh | bash
 ```
 
-Both scripts copy `timberline-glow.json` and `timberline-glow.jpg` into T3 Code's themes folder. If an existing copy is different, they back it up with a timestamp first, and they never delete anything.
+Both scripts copy `timberline-glow.json` and `timberline-glow.webp` into T3 Code's themes folder. If an existing copy is different, they back it up with a timestamp first. An older `timberline-glow.jpg` from a previous version is renamed to a backup so the new photo is used. Nothing is deleted.
 
 ### By hand
 
-Copy both files from `theme/` into the themes folder and keep their names. The photo must be named after the theme id.
+Copy both files from `theme/` into the themes folder and keep their names. The photo must be named after the theme id. If you have an older `timberline-glow.jpg` there, move it out.
 
 | OS | Themes folder |
 |---|---|
@@ -66,7 +76,7 @@ In T3 Code, open **Settings → Appearance**. Under **Themes**, pick **Moonlit T
 
 ```text
 Install the Moonlit Timberline theme from https://github.com/ArcticSlayy/moonlit-timberline.
-Copy theme/timberline-glow.json and theme/timberline-glow.jpg from the main branch into my
+Copy theme/timberline-glow.json and theme/timberline-glow.webp from the main branch into my
 T3 Code themes folder (~/.t3/userdata/themes/, or $T3CODE_HOME/userdata/themes/ if set),
 keeping the file names. Then switch T3 Code to the timberline-glow theme in dark mode.
 ```
@@ -75,8 +85,9 @@ keeping the file names. Then switch T3 Code to the timberline-glow theme in dark
 
 - Keep the `css` string under 100,000 characters and free of backslashes. T3 drops declarations that contain backslashes.
 - Animate only `opacity` and `transform`, and never put `!important` on a property that a keyframe animates.
-- Lower the motion with your OS **reduce motion** setting. The theme respects it.
+- The moving pieces are positioned for this photo. If you swap the photo, remove the `::before` and `::after` rules on `[data-workspace-area$=n]` and the `[data-chat-workspace-drop-target]::before` rule, or the fire and train will float over your image.
+- The scene needs a wide window: the train's reflection shows from 1280 px.
 
 ## Licence
 
-The CSS, JSON and install scripts are MIT licensed. The background photo is not covered; see [theme/ART-NOTICE.md](theme/ART-NOTICE.md).
+The CSS, JSON and install scripts are MIT licensed. The background art has its own note; see [theme/ART-NOTICE.md](theme/ART-NOTICE.md).
