@@ -20,19 +20,19 @@ Made by **[@ArcticSlayy](https://github.com/ArcticSlayy)**
 
 - A weathered cabin with lit windows, chimney smoke and a campfire that flickers on the snow.
 - Two deer by the fire that browse, lift their heads and flick their ears.
-- A train that crosses the stone viaduct every 36 seconds, with its lights reflected in the pool below.
-- Snow falling in two depths, kept out of the reading column.
+- A train that crosses the stone viaduct every 3 minutes, with its lights reflected in the pool below.
+- Snow falling in two depths, thinning out before it reaches the reading column.
 
 It's designed for long sessions and for astigmatism:
 
 - No pure white text, and no glow or blur on text.
-- Large type. A soft dark band sits behind the reading column, so body text measures 11:1 or better over the photo and muted text 7.9:1, at every window width tested.
-- Clear, distinct colours for working, waiting, input and done.
+- Large type. A soft dark band sits behind the reading column, so body text measures at least 9.8:1 over the photo and muted text at least 7:1, at every window width tested.
+- Clear, distinct colours for working, waiting, input and done, and tinted rows for added and removed lines in diffs.
 
-It's also built to cost almost nothing while it runs:
+It's also built to stay light while it runs:
 
-- The background is a still photo (about 150 KB). The moving parts are tiny separate pieces, so the app never redraws the whole picture.
-- Motion uses opacity and transform only. On the test page the window makes **0 repaints** while idle and uses about the same processor time as a plain still background.
+- The background is a still photo (about 150 KB). The moving parts are tiny looping images that all update together, about 17 times a second, so the app never redraws the whole picture.
+- On the test page the main thread makes **0 repaints** while idle. The animation is drawn by the graphics process instead, and the whole browser uses about 6 to 7% of one processor core on the test PC. Earlier versions of this page said it cost the same as a still background. That was wrong, because the graphics process had not been counted.
 - Your OS **reduce motion** setting stops the fire, smoke, deer, train and falling snow.
 
 The animation above comes from a test page. Its project and thread names are made up.
@@ -84,9 +84,8 @@ keeping the file names. Then switch T3 Code to the timberline-glow theme in dark
 ## Customize
 
 - Keep the `css` string under 100,000 characters and free of backslashes. T3 drops declarations that contain backslashes.
-- Animate only `opacity` and `transform`, and never put `!important` on a property that a keyframe animates.
-- The moving pieces are positioned for this photo. If you swap the photo, remove the `::before` and `::after` rules on `[data-workspace-area$=n]` and the `[data-chat-workspace-drop-target]::before` rule, or the fire and train will float over your image.
-- The scene needs a wide window: the train's reflection shows from 1280 px.
+- Keep every moving image on the same 60 ms step. Images that update at different moments make the app draw more frames.
+- The moving pieces are positioned for this photo. If you swap the photo, remove the image layers in the `[data-workspace-area$=n]::before` rule, or the fire and train will float over your image.
 
 ## Licence
 
