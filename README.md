@@ -32,8 +32,8 @@ It's designed for long sessions and for astigmatism:
 
 It's also built to stay light while it runs:
 
-- The background is a still photo (about 150 KB). The moving parts are tiny looping images that all update together, about 17 times a second, so the app never redraws the whole picture.
-- Idle cost, measured in T3 Code's own interface on the test PC (sample threads, headless Chrome): about 13% of one processor core with this theme and about 5% with no theme. Nearly all of the difference is the moving scene. Earlier versions of this page gave 6 to 7%, which came from a simpler test page and was too low.
+- The background is a still photo (about 150 KB). The moving parts are tiny looping images that update about 17 times a second. **The scene moves while your mouse is over T3 Code and holds still when it leaves**, so it costs almost nothing while you work in another app.
+- Idle cost, measured in T3 Code's own interface on the test PC (sample threads, headless Chrome): about 11% of one processor core while the scene moves, about 5% while it holds still, and about 4% with no theme. With an agent running in the open thread: about 19%, 14% and 12%.
 - Typing stays light: restyling while typing one sentence takes about 14 ms in total, down from about 160 ms in earlier versions (about 3 ms with no theme).
 - Your OS **reduce motion** setting stops the fire, smoke, deer, train and falling snow.
 
