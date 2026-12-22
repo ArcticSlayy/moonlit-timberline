@@ -28,12 +28,13 @@ It's designed for long sessions and for astigmatism:
 - No pure white text, and no glow or blur on text.
 - Large type. A soft dark band sits behind the reading column, so body text measures at least 9.8:1 over the photo and muted text at least 7:1, at every window width tested.
 - Clear, distinct colours for working, waiting, input and done, and tinted rows for added and removed lines in diffs.
-- Small labels on the Settings pages are raised to 13px, and the permission menu shows names beside its icons.
+- Small labels on the Settings, Usage and Pull requests pages are raised to 13px, and the permission menu shows names beside its icons.
 
 It's also built to stay light while it runs:
 
 - The background is a still photo (about 150 KB). The moving parts are tiny looping images that all update together, about 17 times a second, so the app never redraws the whole picture.
-- On the test page the main thread makes **0 repaints** while idle. The animation is drawn by the graphics process instead, and the whole browser uses about 6 to 7% of one processor core on the test PC. Earlier versions of this page said it cost the same as a still background. That was wrong, because the graphics process had not been counted.
+- Idle cost, measured in T3 Code's own interface on the test PC (sample threads, headless Chrome): about 15% of one processor core with this theme and about 5% with no theme. Nearly all of the difference is the moving scene. Earlier versions of this page gave 6 to 7%, which came from a simpler test page and was too low.
+- Typing stays light: restyling while typing one sentence takes about 14 ms in total, down from about 160 ms in earlier versions (about 3 ms with no theme).
 - Your OS **reduce motion** setting stops the fire, smoke, deer, train and falling snow.
 
 The animation above comes from a test page. Its project and thread names are made up.
