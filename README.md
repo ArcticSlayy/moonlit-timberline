@@ -27,7 +27,9 @@ It's designed for long sessions and for astigmatism:
 
 - No pure white text, and no glow or blur on text.
 - Large type. A soft dark band sits behind the reading column, so body text measures at least 9.8:1 over the photo and muted text at least 7:1, at every window width tested.
-- Clear, distinct colours for working, waiting, input and done, and tinted rows for added and removed lines in diffs.
+- A sidebar you can read at a glance: threads that need you get a solid badge and a tinted row, running threads stay quiet, and finished ones get a green tick.
+- Diffs with tinted rows for added and removed lines, and comments lifted from about 3:1 to at least 6:1 on those rows (about 4:1 on highlighted words).
+- Tables on a dark panel, clearly spaced headings and lists, and quotes that sit next to your comments on them.
 - Small labels on the Settings, Usage and Pull requests pages are raised to 13px, and the permission menu shows names beside its icons.
 
 It's also built to stay light while it runs:
